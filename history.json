@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T22:45:57+00:00",
+  "updatedAt": "2026-11-29T21:43:45+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -918,6 +918,15 @@
       "sport": "Futsal",
       "event": "SPORTING CP vs SCU TORREENSE",
       "date": "2026-11-28T21:15:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-11-29T21:43:45+00:00",
+      "type": "left_open_games",
+      "id": "22007",
+      "sport": "Futebol",
+      "event": "FC PORTO vs SPORTING CP",
+      "date": "2026-11-29T20:30:00",
       "fields": {}
     }
   ]

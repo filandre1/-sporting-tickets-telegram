@@ -1,28 +1,9 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-11-29T13:17:31+00:00",
+  "baseline_registrado_em": "2026-11-29T21:43:45+00:00",
   "ultimo_resumo_diario_lisboa": "2026-11-29",
   "jogos": [
-    {
-      "id": "22007",
-      "token": "8R1UK0JHGNPU",
-      "date": "2026-11-29T20:30:00",
-      "event": "FC PORTO vs SPORTING CP",
-      "sport": "Futebol",
-      "football": true,
-      "competition": "Liga Portugal Betclic",
-      "home": "FC PORTO",
-      "away": "SPORTING CP",
-      "soldOut": true,
-      "allowSale": true,
-      "allowOnGoingSales": false,
-      "disabledReasonDesc": "Esgotado",
-      "member": true,
-      "public": false,
-      "eclectic": false,
-      "isDateConfirmed": true
-    },
     {
       "id": "22017",
       "token": "PPAVJKQ4YNLY",
