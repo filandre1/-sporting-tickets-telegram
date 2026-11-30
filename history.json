@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T21:43:45+00:00",
+  "updatedAt": "2026-11-30T15:18:51+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -928,6 +928,20 @@
       "event": "FC PORTO vs SPORTING CP",
       "date": "2026-11-29T20:30:00",
       "fields": {}
+    },
+    {
+      "observedAt": "2026-11-30T15:18:51+00:00",
+      "type": "updated",
+      "id": "22016",
+      "sport": "Voleibol",
+      "event": "SPORTING CP vs ALA GONDOMAR",
+      "date": "2026-12-01T18:30:00",
+      "fields": {
+        "date": {
+          "before": "2026-12-01T18:00:00",
+          "after": "2026-12-01T18:30:00"
+        }
+      }
     }
   ]
 }

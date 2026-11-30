@@ -1,8 +1,8 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-11-29T21:43:45+00:00",
-  "ultimo_resumo_diario_lisboa": "2026-11-29",
+  "baseline_registrado_em": "2026-11-30T15:18:51+00:00",
+  "ultimo_resumo_diario_lisboa": "2026-11-30",
   "jogos": [
     {
       "id": "22017",
@@ -26,7 +26,7 @@
     {
       "id": "22016",
       "token": "OWV9CZJ2ATLF",
-      "date": "2026-12-01T18:00:00",
+      "date": "2026-12-01T18:30:00",
       "event": "SPORTING CP vs ALA GONDOMAR",
       "sport": "Voleibol",
       "football": false,
