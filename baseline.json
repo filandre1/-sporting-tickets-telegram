@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-11-30T15:18:51+00:00",
+  "baseline_registrado_em": "2026-12-01T06:48:21+00:00",
   "ultimo_resumo_diario_lisboa": "2026-11-30",
   "jogos": [
     {
@@ -191,6 +191,25 @@
       "disabledReasonDesc": "Esgotado",
       "member": true,
       "public": true,
+      "eclectic": false,
+      "isDateConfirmed": true
+    },
+    {
+      "id": "22032",
+      "token": "UWM26FSQB03B",
+      "date": "2026-12-12T20:30:00",
+      "event": "GIL VICENTE FC vs SPORTING CP",
+      "sport": "Futebol",
+      "football": true,
+      "competition": "Liga Portugal Betclic",
+      "home": "GIL VICENTE FC",
+      "away": "SPORTING CP",
+      "soldOut": false,
+      "allowSale": true,
+      "allowOnGoingSales": false,
+      "disabledReasonDesc": "Brevemente disponível",
+      "member": true,
+      "public": false,
       "eclectic": false,
       "isDateConfirmed": true
     },
