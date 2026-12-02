@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T06:48:21+00:00",
+  "updatedAt": "2026-12-02T04:23:08+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -950,6 +950,24 @@
       "sport": "Futebol",
       "event": "GIL VICENTE FC vs SPORTING CP",
       "date": "2026-12-12T20:30:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-02T04:23:08+00:00",
+      "type": "left_open_games",
+      "id": "22016",
+      "sport": "Voleibol",
+      "event": "SPORTING CP vs ALA GONDOMAR",
+      "date": "2026-12-01T18:30:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-02T04:23:08+00:00",
+      "type": "left_open_games",
+      "id": "22017",
+      "sport": "Hóquei",
+      "event": "SPORTING CP vs AD OEIRAS",
+      "date": "2026-12-01T15:00:00",
       "fields": {}
     }
   ]
