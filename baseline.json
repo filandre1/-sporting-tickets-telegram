@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-02T04:23:08+00:00",
+  "baseline_registrado_em": "2026-12-03T04:55:56+00:00",
   "ultimo_resumo_diario_lisboa": "2026-11-30",
   "jogos": [
     {
@@ -119,6 +119,25 @@
       "isDateConfirmed": true
     },
     {
+      "id": "22021",
+      "token": "H4Z3JTQMO7B2",
+      "date": "2026-12-09T19:30:00",
+      "event": "SPORTING CP vs VFB FRIEDRICHSHAFEN",
+      "sport": "Voleibol",
+      "football": false,
+      "competition": "CEV CUP",
+      "home": "SPORTING CP",
+      "away": "VFB FRIEDRICHSHAFEN",
+      "soldOut": false,
+      "allowSale": true,
+      "allowOnGoingSales": false,
+      "disabledReasonDesc": "Esgotado",
+      "member": true,
+      "public": true,
+      "eclectic": true,
+      "isDateConfirmed": true
+    },
+    {
       "id": "22029",
       "token": "ZEFZRLYAW05G",
       "date": "2026-12-12T09:00:00",
@@ -166,6 +185,25 @@
       "competition": "Liga Portugal Betclic",
       "home": "GIL VICENTE FC",
       "away": "SPORTING CP",
+      "soldOut": false,
+      "allowSale": true,
+      "allowOnGoingSales": false,
+      "disabledReasonDesc": "Brevemente disponível",
+      "member": true,
+      "public": false,
+      "eclectic": false,
+      "isDateConfirmed": true
+    },
+    {
+      "id": "22033",
+      "token": "AS62KVPX887M",
+      "date": "2026-12-16T20:45:00",
+      "event": "SPORTING CP vs ATLÉTICO CP",
+      "sport": "Futebol",
+      "football": true,
+      "competition": "Taça de Portugal",
+      "home": "SPORTING CP",
+      "away": "ATLÉTICO CP",
       "soldOut": false,
       "allowSale": true,
       "allowOnGoingSales": false,

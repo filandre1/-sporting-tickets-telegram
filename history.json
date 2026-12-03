@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T04:23:08+00:00",
+  "updatedAt": "2026-12-03T04:55:56+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -968,6 +968,24 @@
       "sport": "Hóquei",
       "event": "SPORTING CP vs AD OEIRAS",
       "date": "2026-12-01T15:00:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-03T04:55:56+00:00",
+      "type": "added",
+      "id": "22021",
+      "sport": "Voleibol",
+      "event": "SPORTING CP vs VFB FRIEDRICHSHAFEN",
+      "date": "2026-12-09T19:30:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-03T04:55:56+00:00",
+      "type": "added",
+      "id": "22033",
+      "sport": "Futebol",
+      "event": "SPORTING CP vs ATLÉTICO CP",
+      "date": "2026-12-16T20:45:00",
       "fields": {}
     }
   ]
