@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T05:54:07+00:00",
+  "updatedAt": "2026-12-04T14:44:50+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -1010,6 +1010,15 @@
           "after": true
         }
       }
+    },
+    {
+      "observedAt": "2026-12-04T14:44:50+00:00",
+      "type": "added",
+      "id": "22022",
+      "sport": "Futsal",
+      "event": "SPORTING CP vs UP VENDA NOVA",
+      "date": "2026-12-12T18:00:00",
+      "fields": {}
     }
   ]
 }

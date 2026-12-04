@@ -1,8 +1,8 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-04T05:54:07+00:00",
-  "ultimo_resumo_diario_lisboa": "2026-11-30",
+  "baseline_registrado_em": "2026-12-04T14:44:50+00:00",
+  "ultimo_resumo_diario_lisboa": "2026-12-04",
   "jogos": [
     {
       "id": "22000",
@@ -154,6 +154,25 @@
       "member": true,
       "public": true,
       "eclectic": false,
+      "isDateConfirmed": true
+    },
+    {
+      "id": "22022",
+      "token": "0ESE0HYHCF77",
+      "date": "2026-12-12T18:00:00",
+      "event": "SPORTING CP vs UP VENDA NOVA",
+      "sport": "Futsal",
+      "football": false,
+      "competition": "Liga Placard",
+      "home": "SPORTING CP",
+      "away": "UP VENDA NOVA",
+      "soldOut": false,
+      "allowSale": true,
+      "allowOnGoingSales": false,
+      "disabledReasonDesc": "Esgotado",
+      "member": true,
+      "public": true,
+      "eclectic": true,
       "isDateConfirmed": true
     },
     {
