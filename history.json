@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T04:55:56+00:00",
+  "updatedAt": "2026-12-04T05:54:07+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -987,6 +987,29 @@
       "event": "SPORTING CP vs ATLÉTICO CP",
       "date": "2026-12-16T20:45:00",
       "fields": {}
+    },
+    {
+      "observedAt": "2026-12-04T05:54:07+00:00",
+      "type": "left_open_games",
+      "id": "22018",
+      "sport": "Andebol",
+      "event": "SPORTING CP vs BARÇA",
+      "date": "2026-12-03T19:45:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-04T05:54:07+00:00",
+      "type": "updated",
+      "id": "22033",
+      "sport": "Futebol",
+      "event": "SPORTING CP vs ATLÉTICO CP",
+      "date": "2026-12-16T20:45:00",
+      "fields": {
+        "public": {
+          "before": false,
+          "after": true
+        }
+      }
     }
   ]
 }
