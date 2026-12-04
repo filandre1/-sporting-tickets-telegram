@@ -1,28 +1,9 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-04T14:44:50+00:00",
+  "baseline_registrado_em": "2026-12-04T22:28:39+00:00",
   "ultimo_resumo_diario_lisboa": "2026-12-04",
   "jogos": [
-    {
-      "id": "22000",
-      "token": "LQRM0FHE229H",
-      "date": "2026-12-04T20:15:00",
-      "event": "SPORTING CP vs CS MARÍTIMO",
-      "sport": "Futebol",
-      "football": true,
-      "competition": "Liga Portugal Betclic",
-      "home": "SPORTING CP",
-      "away": "CS MARÍTIMO",
-      "soldOut": false,
-      "allowSale": true,
-      "allowOnGoingSales": false,
-      "disabledReasonDesc": "Temporariamente indisponível",
-      "member": true,
-      "public": true,
-      "eclectic": false,
-      "isDateConfirmed": true
-    },
     {
       "id": "22019",
       "token": "12G5YJJESKKW",
@@ -192,6 +173,25 @@
       "member": true,
       "public": false,
       "eclectic": false,
+      "isDateConfirmed": true
+    },
+    {
+      "id": "22023",
+      "token": "DS0XJDA03QSG",
+      "date": "2026-12-13T19:30:00",
+      "event": "SPORTING CP vs FC PORTO",
+      "sport": "Hóquei",
+      "football": false,
+      "competition": "Campeonato Placard",
+      "home": "SPORTING CP",
+      "away": "FC PORTO",
+      "soldOut": false,
+      "allowSale": true,
+      "allowOnGoingSales": false,
+      "disabledReasonDesc": "Esgotado",
+      "member": true,
+      "public": false,
+      "eclectic": true,
       "isDateConfirmed": true
     },
     {
