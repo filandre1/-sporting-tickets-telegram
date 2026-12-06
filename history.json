@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:16:15+00:00",
+  "updatedAt": "2026-12-06T20:25:42+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -1055,6 +1055,24 @@
       "event": "SPORTING CP vs TFK BEITAR",
       "date": "2026-12-05T20:00:00",
       "fields": {}
+    },
+    {
+      "observedAt": "2026-12-06T20:25:42+00:00",
+      "type": "updated",
+      "id": "22034",
+      "sport": "Andebol",
+      "event": "SL BENFICA vs SPORTING CP",
+      "date": "2026-12-06T21:00:00",
+      "fields": {
+        "soldOut": {
+          "before": false,
+          "after": true
+        },
+        "disabledReasonDesc": {
+          "before": "Esgotado",
+          "after": "Período de compra encerrado"
+        }
+      }
     }
   ]
 }

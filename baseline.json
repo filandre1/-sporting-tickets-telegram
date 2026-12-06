@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-06T11:56:40+00:00",
+  "baseline_registrado_em": "2026-12-06T20:25:42+00:00",
   "ultimo_resumo_diario_lisboa": "2026-12-06",
   "jogos": [
     {
@@ -14,10 +14,10 @@
       "competition": "Campeonato Betclic",
       "home": "SL BENFICA",
       "away": "SPORTING CP",
-      "soldOut": false,
+      "soldOut": true,
       "allowSale": true,
       "allowOnGoingSales": false,
-      "disabledReasonDesc": "Esgotado",
+      "disabledReasonDesc": "Período de compra encerrado",
       "member": true,
       "public": false,
       "eclectic": false,
