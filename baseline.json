@@ -1,28 +1,9 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-06T20:25:42+00:00",
+  "baseline_registrado_em": "2026-12-07T02:30:14+00:00",
   "ultimo_resumo_diario_lisboa": "2026-12-06",
   "jogos": [
-    {
-      "id": "22034",
-      "token": "XM38NNDORZ1G",
-      "date": "2026-12-06T21:00:00",
-      "event": "SL BENFICA vs SPORTING CP",
-      "sport": "Andebol",
-      "football": false,
-      "competition": "Campeonato Betclic",
-      "home": "SL BENFICA",
-      "away": "SPORTING CP",
-      "soldOut": true,
-      "allowSale": true,
-      "allowOnGoingSales": false,
-      "disabledReasonDesc": "Período de compra encerrado",
-      "member": true,
-      "public": false,
-      "eclectic": false,
-      "isDateConfirmed": true
-    },
     {
       "id": "22005",
       "token": "QGN7ZTBJJV11",
