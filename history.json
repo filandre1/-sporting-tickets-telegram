@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T02:30:14+00:00",
+  "updatedAt": "2026-12-09T00:45:16+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -1081,6 +1081,15 @@
       "sport": "Andebol",
       "event": "SL BENFICA vs SPORTING CP",
       "date": "2026-12-06T21:00:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-09T00:45:16+00:00",
+      "type": "left_open_games",
+      "id": "22005",
+      "sport": "Futebol",
+      "event": "AS ROMA vs SPORTING CP",
+      "date": "2026-12-08T21:00:00",
       "fields": {}
     }
   ]

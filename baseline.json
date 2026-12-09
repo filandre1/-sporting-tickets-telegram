@@ -1,28 +1,9 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-08T14:16:57+00:00",
+  "baseline_registrado_em": "2026-12-09T00:45:16+00:00",
   "ultimo_resumo_diario_lisboa": "2026-12-08",
   "jogos": [
-    {
-      "id": "22005",
-      "token": "QGN7ZTBJJV11",
-      "date": "2026-12-08T21:00:00",
-      "event": "AS ROMA vs SPORTING CP",
-      "sport": "Futebol",
-      "football": true,
-      "competition": "Liga dos Campeões",
-      "home": "AS ROMA",
-      "away": "SPORTING CP",
-      "soldOut": true,
-      "allowSale": true,
-      "allowOnGoingSales": false,
-      "disabledReasonDesc": "Esgotado",
-      "member": true,
-      "public": false,
-      "eclectic": false,
-      "isDateConfirmed": true
-    },
     {
       "id": "22021",
       "token": "H4Z3JTQMO7B2",
