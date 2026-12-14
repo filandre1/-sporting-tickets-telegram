@@ -1,8 +1,8 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-14T00:50:05+00:00",
-  "ultimo_resumo_diario_lisboa": "2026-12-13",
+  "baseline_registrado_em": "2026-12-14T15:35:59+00:00",
+  "ultimo_resumo_diario_lisboa": "2026-12-14",
   "jogos": [
     {
       "id": "22024",
@@ -96,6 +96,25 @@
       "disabledReasonDesc": "Esgotado",
       "member": true,
       "public": false,
+      "eclectic": true,
+      "isDateConfirmed": true
+    },
+    {
+      "id": "22039",
+      "token": "AYNWNTZESBZZ",
+      "date": "2026-12-21T19:00:00",
+      "event": "SPORTING CP vs MARÍTIMO MADEIRA SAD",
+      "sport": "Andebol",
+      "football": false,
+      "competition": "Campeonato Betclic",
+      "home": "SPORTING CP",
+      "away": "MARÍTIMO MADEIRA SAD",
+      "soldOut": false,
+      "allowSale": true,
+      "allowOnGoingSales": false,
+      "disabledReasonDesc": "Esgotado",
+      "member": true,
+      "public": true,
       "eclectic": true,
       "isDateConfirmed": true
     },
