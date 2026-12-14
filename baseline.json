@@ -1,28 +1,9 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-13T08:33:03+00:00",
+  "baseline_registrado_em": "2026-12-14T00:50:05+00:00",
   "ultimo_resumo_diario_lisboa": "2026-12-13",
   "jogos": [
-    {
-      "id": "22023",
-      "token": "DS0XJDA03QSG",
-      "date": "2026-12-13T19:30:00",
-      "event": "SPORTING CP vs FC PORTO",
-      "sport": "Hóquei",
-      "football": false,
-      "competition": "Campeonato Placard",
-      "home": "SPORTING CP",
-      "away": "FC PORTO",
-      "soldOut": false,
-      "allowSale": true,
-      "allowOnGoingSales": false,
-      "disabledReasonDesc": "Esgotado",
-      "member": true,
-      "public": false,
-      "eclectic": true,
-      "isDateConfirmed": true
-    },
     {
       "id": "22024",
       "token": "AVYI9EY84KA3",
@@ -131,9 +112,9 @@
       "soldOut": false,
       "allowSale": true,
       "allowOnGoingSales": false,
-      "disabledReasonDesc": "Brevemente disponível",
+      "disabledReasonDesc": "Temporariamente indisponível",
       "member": true,
-      "public": false,
+      "public": true,
       "eclectic": false,
       "isDateConfirmed": true
     },
