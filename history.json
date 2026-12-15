@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T15:35:59+00:00",
+  "updatedAt": "2026-12-15T12:38:49+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -1234,6 +1234,15 @@
       "sport": "Andebol",
       "event": "SPORTING CP vs MARÍTIMO MADEIRA SAD",
       "date": "2026-12-21T19:00:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-15T12:38:49+00:00",
+      "type": "added",
+      "id": "22041",
+      "sport": "Futebol",
+      "event": "SPORTING CP vs CD SANTA CLARA",
+      "date": "2027-01-02T20:30:00",
       "fields": {}
     }
   ]

@@ -1,8 +1,8 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-14T15:35:59+00:00",
-  "ultimo_resumo_diario_lisboa": "2026-12-14",
+  "baseline_registrado_em": "2026-12-15T12:38:49+00:00",
+  "ultimo_resumo_diario_lisboa": "2026-12-15",
   "jogos": [
     {
       "id": "22024",
@@ -134,6 +134,25 @@
       "disabledReasonDesc": "Temporariamente indisponível",
       "member": true,
       "public": true,
+      "eclectic": false,
+      "isDateConfirmed": true
+    },
+    {
+      "id": "22041",
+      "token": "XQNMMYEK2KEU",
+      "date": "2027-01-02T20:30:00",
+      "event": "SPORTING CP vs CD SANTA CLARA",
+      "sport": "Futebol",
+      "football": true,
+      "competition": "Liga Portugal Betclic",
+      "home": "SPORTING CP",
+      "away": "CD SANTA CLARA",
+      "soldOut": false,
+      "allowSale": true,
+      "allowOnGoingSales": false,
+      "disabledReasonDesc": "Esgotado",
+      "member": true,
+      "public": false,
       "eclectic": false,
       "isDateConfirmed": true
     },
