@@ -1,28 +1,9 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-15T12:38:49+00:00",
-  "ultimo_resumo_diario_lisboa": "2026-12-15",
+  "baseline_registrado_em": "2026-12-16T17:55:51+00:00",
+  "ultimo_resumo_diario_lisboa": "2026-12-16",
   "jogos": [
-    {
-      "id": "22024",
-      "token": "AVYI9EY84KA3",
-      "date": "2026-12-15T20:00:00",
-      "event": "SPORTING CP vs CF OS BELENENSES",
-      "sport": "Andebol",
-      "football": false,
-      "competition": "Campeonato Betclic",
-      "home": "SPORTING CP",
-      "away": "CF OS BELENENSES",
-      "soldOut": false,
-      "allowSale": true,
-      "allowOnGoingSales": false,
-      "disabledReasonDesc": "Esgotado",
-      "member": true,
-      "public": true,
-      "eclectic": true,
-      "isDateConfirmed": true
-    },
     {
       "id": "22025",
       "token": "HB9O2LG3UWTP",
@@ -152,7 +133,7 @@
       "allowOnGoingSales": false,
       "disabledReasonDesc": "Esgotado",
       "member": true,
-      "public": false,
+      "public": true,
       "eclectic": false,
       "isDateConfirmed": true
     },
