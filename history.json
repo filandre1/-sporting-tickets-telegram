@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T17:55:51+00:00",
+  "updatedAt": "2026-12-16T23:59:26+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -1267,6 +1267,33 @@
           "after": true
         }
       }
+    },
+    {
+      "observedAt": "2026-12-16T23:59:26+00:00",
+      "type": "added",
+      "id": "22040",
+      "sport": "Basquetebol",
+      "event": "SPORTING CP vs ESENLER EROKSPOR",
+      "date": "2026-12-23T19:30:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-16T23:59:26+00:00",
+      "type": "left_open_games",
+      "id": "22025",
+      "sport": "Basquetebol",
+      "event": "SPORTING CP vs GENCE BC",
+      "date": "2026-12-16T18:30:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-16T23:59:26+00:00",
+      "type": "left_open_games",
+      "id": "22033",
+      "sport": "Futebol",
+      "event": "SPORTING CP vs ATLÉTICO CP",
+      "date": "2026-12-16T20:45:00",
+      "fields": {}
     }
   ]
 }
