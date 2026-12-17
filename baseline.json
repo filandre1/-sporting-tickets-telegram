@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-17T12:55:11+00:00",
+  "baseline_registrado_em": "2026-12-17T18:23:50+00:00",
   "ultimo_resumo_diario_lisboa": "2026-12-17",
   "jogos": [
     {
@@ -115,6 +115,25 @@
       "disabledReasonDesc": "Esgotado",
       "member": true,
       "public": true,
+      "eclectic": false,
+      "isDateConfirmed": true
+    },
+    {
+      "id": "22046",
+      "token": "0PA5L4GAD5BG",
+      "date": "2027-01-06T20:15:00",
+      "event": "SPORTING CP vs FC FAMALICÃO",
+      "sport": "Futebol",
+      "football": true,
+      "competition": "Allianz Cup",
+      "home": "SPORTING CP",
+      "away": "FC FAMALICÃO",
+      "soldOut": false,
+      "allowSale": true,
+      "allowOnGoingSales": false,
+      "disabledReasonDesc": "Brevemente disponível",
+      "member": true,
+      "public": false,
       "eclectic": false,
       "isDateConfirmed": true
     },
