@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T18:23:50+00:00",
+  "updatedAt": "2026-12-18T15:03:12+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -1303,6 +1303,20 @@
       "event": "SPORTING CP vs FC FAMALICÃO",
       "date": "2027-01-06T20:15:00",
       "fields": {}
+    },
+    {
+      "observedAt": "2026-12-18T15:03:12+00:00",
+      "type": "updated",
+      "id": "22041",
+      "sport": "Futebol",
+      "event": "SPORTING CP vs CD SANTA CLARA",
+      "date": "2027-01-02T20:30:00",
+      "fields": {
+        "disabledReasonDesc": {
+          "before": "Esgotado",
+          "after": "Temporariamente indisponível"
+        }
+      }
     }
   ]
 }
