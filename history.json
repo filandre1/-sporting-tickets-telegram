@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T15:03:12+00:00",
+  "updatedAt": "2026-12-18T23:39:49+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -1315,6 +1315,90 @@
         "disabledReasonDesc": {
           "before": "Esgotado",
           "after": "Temporariamente indisponível"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-18T23:39:49+00:00",
+      "type": "updated",
+      "id": "22026",
+      "sport": "Basquetebol",
+      "event": "SPORTING CP vs QUELUZ O NOSSO PREGO",
+      "date": "2026-12-19T15:00:00",
+      "fields": {
+        "disabledReasonDesc": {
+          "before": "Esgotado",
+          "after": "Brevemente disponível"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-18T23:39:49+00:00",
+      "type": "updated",
+      "id": "22027",
+      "sport": "Voleibol",
+      "event": "SPORTING CP vs SL BENFICA",
+      "date": "2026-12-19T18:00:00",
+      "fields": {
+        "disabledReasonDesc": {
+          "before": "Esgotado",
+          "after": "Brevemente disponível"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-18T23:39:49+00:00",
+      "type": "updated",
+      "id": "22036",
+      "sport": "Futebol",
+      "event": "SPORTING CP vs GD ESTORIL PRAIA",
+      "date": "2026-12-22T20:45:00",
+      "fields": {
+        "disabledReasonDesc": {
+          "before": "Temporariamente indisponível",
+          "after": "Brevemente disponível"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-18T23:39:49+00:00",
+      "type": "updated",
+      "id": "22039",
+      "sport": "Andebol",
+      "event": "SPORTING CP vs MARÍTIMO MADEIRA SAD",
+      "date": "2026-12-21T19:00:00",
+      "fields": {
+        "disabledReasonDesc": {
+          "before": "Esgotado",
+          "after": "Brevemente disponível"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-18T23:39:49+00:00",
+      "type": "updated",
+      "id": "22040",
+      "sport": "Basquetebol",
+      "event": "SPORTING CP vs ESENLER EROKSPOR",
+      "date": "2026-12-23T19:30:00",
+      "fields": {
+        "disabledReasonDesc": {
+          "before": "Esgotado",
+          "after": "Brevemente disponível"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-18T23:39:49+00:00",
+      "type": "updated",
+      "id": "22041",
+      "sport": "Futebol",
+      "event": "SPORTING CP vs CD SANTA CLARA",
+      "date": "2027-01-02T20:30:00",
+      "fields": {
+        "disabledReasonDesc": {
+          "before": "Temporariamente indisponível",
+          "after": "Brevemente disponível"
         }
       }
     }
