@@ -1,28 +1,9 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-19T10:43:19+00:00",
+  "baseline_registrado_em": "2026-12-19T15:52:39+00:00",
   "ultimo_resumo_diario_lisboa": "2026-12-19",
   "jogos": [
-    {
-      "id": "22026",
-      "token": "8M92E654P2M7",
-      "date": "2026-12-19T15:00:00",
-      "event": "SPORTING CP vs QUELUZ O NOSSO PREGO",
-      "sport": "Basquetebol",
-      "football": false,
-      "competition": "Liga Betclic",
-      "home": "SPORTING CP",
-      "away": "QUELUZ O NOSSO PREGO",
-      "soldOut": false,
-      "allowSale": true,
-      "allowOnGoingSales": false,
-      "disabledReasonDesc": "Brevemente disponível",
-      "member": true,
-      "public": true,
-      "eclectic": true,
-      "isDateConfirmed": true
-    },
     {
       "id": "22027",
       "token": "EZSTUE1KW128",

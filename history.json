@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T23:39:49+00:00",
+  "updatedAt": "2026-12-19T15:52:39+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -1401,6 +1401,15 @@
           "after": "Brevemente disponível"
         }
       }
+    },
+    {
+      "observedAt": "2026-12-19T15:52:39+00:00",
+      "type": "left_open_games",
+      "id": "22026",
+      "sport": "Basquetebol",
+      "event": "SPORTING CP vs QUELUZ O NOSSO PREGO",
+      "date": "2026-12-19T15:00:00",
+      "fields": {}
     }
   ]
 }
