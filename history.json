@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T19:48:24+00:00",
+  "updatedAt": "2026-12-21T22:35:10+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -1418,6 +1418,24 @@
       "sport": "Voleibol",
       "event": "SPORTING CP vs SL BENFICA",
       "date": "2026-12-19T18:00:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-21T22:35:10+00:00",
+      "type": "added",
+      "id": "22044",
+      "sport": "Futebol",
+      "event": "SL BENFICA vs SPORTING CP",
+      "date": "2026-12-29T20:45:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-21T22:35:10+00:00",
+      "type": "left_open_games",
+      "id": "22039",
+      "sport": "Andebol",
+      "event": "SPORTING CP vs MARÍTIMO MADEIRA SAD",
+      "date": "2026-12-21T19:00:00",
       "fields": {}
     }
   ]
