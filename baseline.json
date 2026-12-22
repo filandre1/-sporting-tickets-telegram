@@ -1,28 +1,9 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-22T11:29:01+00:00",
+  "baseline_registrado_em": "2026-12-22T23:50:08+00:00",
   "ultimo_resumo_diario_lisboa": "2026-12-22",
   "jogos": [
-    {
-      "id": "22036",
-      "token": "T0R1TTA8SU5S",
-      "date": "2026-12-22T20:45:00",
-      "event": "SPORTING CP vs GD ESTORIL PRAIA",
-      "sport": "Futebol",
-      "football": true,
-      "competition": "Liga Portugal Betclic",
-      "home": "SPORTING CP",
-      "away": "GD ESTORIL PRAIA",
-      "soldOut": false,
-      "allowSale": true,
-      "allowOnGoingSales": false,
-      "disabledReasonDesc": "Brevemente disponível",
-      "member": true,
-      "public": true,
-      "eclectic": false,
-      "isDateConfirmed": true
-    },
     {
       "id": "22040",
       "token": "2JGQWJ2KSOIF",
