@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-28T08:01:39+00:00",
+  "baseline_registrado_em": "2026-12-28T18:57:28+00:00",
   "ultimo_resumo_diario_lisboa": "2026-12-28",
   "jogos": [
     {
@@ -75,6 +75,25 @@
       "allowSale": true,
       "allowOnGoingSales": false,
       "disabledReasonDesc": "Brevemente disponível",
+      "member": true,
+      "public": false,
+      "eclectic": false,
+      "isDateConfirmed": true
+    },
+    {
+      "id": "22048",
+      "token": "VTWNGO5PC252",
+      "date": "2027-01-16T20:30:00",
+      "event": "SPORTING CP vs CF ESTRELA DA AMADORA",
+      "sport": "Futebol",
+      "football": true,
+      "competition": "Liga Portugal Betclic",
+      "home": "SPORTING CP",
+      "away": "CF ESTRELA DA AMADORA",
+      "soldOut": false,
+      "allowSale": true,
+      "allowOnGoingSales": false,
+      "disabledReasonDesc": "Esgotado",
       "member": true,
       "public": false,
       "eclectic": false,
