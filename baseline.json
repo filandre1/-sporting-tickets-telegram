@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-29T10:50:28+00:00",
+  "baseline_registrado_em": "2026-12-29T18:47:07+00:00",
   "ultimo_resumo_diario_lisboa": "2026-12-29",
   "jogos": [
     {
@@ -95,7 +95,7 @@
       "allowOnGoingSales": false,
       "disabledReasonDesc": "Esgotado",
       "member": true,
-      "public": false,
+      "public": true,
       "eclectic": false,
       "isDateConfirmed": true
     },
