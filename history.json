@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T00:33:32+00:00",
+  "updatedAt": "2026-12-30T22:02:11+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -1495,6 +1495,15 @@
       "sport": "Futebol",
       "event": "SL BENFICA vs SPORTING CP",
       "date": "2026-12-29T20:45:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-30T22:02:11+00:00",
+      "type": "left_open_games",
+      "id": "22042",
+      "sport": "Basquetebol",
+      "event": "SPORTING CP vs SL BENFICA",
+      "date": "2026-12-30T19:30:00",
       "fields": {}
     }
   ]

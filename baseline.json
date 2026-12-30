@@ -1,28 +1,9 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-30T16:54:34+00:00",
+  "baseline_registrado_em": "2026-12-30T22:02:11+00:00",
   "ultimo_resumo_diario_lisboa": "2026-12-30",
   "jogos": [
-    {
-      "id": "22042",
-      "token": "HJ3ZLQ2ELH9A",
-      "date": "2026-12-30T19:30:00",
-      "event": "SPORTING CP vs SL BENFICA",
-      "sport": "Basquetebol",
-      "football": false,
-      "competition": "Liga Betclic",
-      "home": "SPORTING CP",
-      "away": "SL BENFICA",
-      "soldOut": false,
-      "allowSale": true,
-      "allowOnGoingSales": false,
-      "disabledReasonDesc": "Esgotado",
-      "member": true,
-      "public": false,
-      "eclectic": false,
-      "isDateConfirmed": true
-    },
     {
       "id": "22041",
       "token": "XQNMMYEK2KEU",
