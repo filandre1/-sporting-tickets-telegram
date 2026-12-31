@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T22:02:11+00:00",
+  "updatedAt": "2026-12-31T18:40:26+00:00",
   "events": [
     {
       "observedAt": "2026-11-01T15:04:32+00:00",
@@ -1505,6 +1505,29 @@
       "event": "SPORTING CP vs SL BENFICA",
       "date": "2026-12-30T19:30:00",
       "fields": {}
+    },
+    {
+      "observedAt": "2026-12-31T18:40:26+00:00",
+      "type": "added",
+      "id": "22047",
+      "sport": "Hóquei",
+      "event": "FC PORTO vs SPORTING CP",
+      "date": "2027-01-07T20:00:00",
+      "fields": {}
+    },
+    {
+      "observedAt": "2026-12-31T18:40:26+00:00",
+      "type": "updated",
+      "id": "22048",
+      "sport": "Futebol",
+      "event": "SPORTING CP vs CF ESTRELA DA AMADORA",
+      "date": "2027-01-16T20:30:00",
+      "fields": {
+        "disabledReasonDesc": {
+          "before": "Esgotado",
+          "after": "Temporariamente indisponível"
+        }
+      }
     }
   ]
 }

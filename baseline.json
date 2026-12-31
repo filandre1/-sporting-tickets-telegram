@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "all_open_games",
-  "baseline_registrado_em": "2026-12-31T10:43:12+00:00",
+  "baseline_registrado_em": "2026-12-31T18:40:26+00:00",
   "ultimo_resumo_diario_lisboa": "2026-12-31",
   "jogos": [
     {
@@ -43,6 +43,25 @@
       "isDateConfirmed": true
     },
     {
+      "id": "22047",
+      "token": "KZMP0NM6N3SV",
+      "date": "2027-01-07T20:00:00",
+      "event": "FC PORTO vs SPORTING CP",
+      "sport": "Hóquei",
+      "football": false,
+      "competition": "WSE Champions League",
+      "home": "FC PORTO",
+      "away": "SPORTING CP",
+      "soldOut": false,
+      "allowSale": true,
+      "allowOnGoingSales": false,
+      "disabledReasonDesc": "Esgotado",
+      "member": true,
+      "public": false,
+      "eclectic": false,
+      "isDateConfirmed": true
+    },
+    {
       "id": "22048",
       "token": "VTWNGO5PC252",
       "date": "2027-01-16T20:30:00",
@@ -55,7 +74,7 @@
       "soldOut": false,
       "allowSale": true,
       "allowOnGoingSales": false,
-      "disabledReasonDesc": "Esgotado",
+      "disabledReasonDesc": "Temporariamente indisponível",
       "member": true,
       "public": true,
       "eclectic": false,
